@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Waveform Studio</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="player">
+
+        <!-- Visualizador de ondas -->
+        <canvas id="waveform"></canvas>
+
+        <!-- Información musical -->
+        <div class="song-info">
+
+        <h1 id="song-title">Do I Wanna Know?</h1>
+        <p id="song-artist">Arctic Monkeys</p>
+        </div>
+
+        <!-- Archivo de audio -->
+        <audio id="audio" src="music/song.mp3"></audio>
+
+        <!-- Barra de progreso -->
+        <input type="range" id="progress" min="0" max="100" value="0">
+
+        <div class="time">
+            <span id="current-time">0:00</span>
+            <span id="duration">0:00</span>
+        </div>
+
+        <!-- Controles de reproducción -->
+        <div class="controls">
+            <button id="previous">⏮</button>
+            <button id="play">▶</button>
+            <button id="next">⏭</button>
+        </div>
+
+        <!-- Control de volumen -->
+        <div class="volume">
+            <span>🔊</span>
+            <input type="range" id="volume" min="0" max="100" value="75">
+        </div>
+
+    </main>
+    <section class="library">
+
+    <div class="library-header">
+        <h2>Music Library</h2>
+        <span id="track-count"></span>
+    </div>
+
+    <div id="song-list"></div>
+
+</section>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
